@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="inp" type="text" oninput="doit()">
+    <h1 id="hh"></h1>
+    <script>
+        function doit(){
+            let input =document.getElementById('inp')
+            let uzunlik = input.value.length;
+            if( uzunlik<4){
+                input.style.border ="5px solid red"
+                document.getElementById('hh').innerHTML="kuchsiz parol"
+                document.getElementById('hh').style.color="red"
+
+            }
+            else if (uzunlik >=4 && uzunlik<=7){
+                input.style.border="5px solid orange"
+                document.getElementById('hh').innerHTML="ortacha parol"
+                 document.getElementById('hh').style.color="orange"
+            }
+            else{
+                input.style.border="5px solid green"
+                document.getElementById('hh').innerHTML="kuchli parol"
+                document.getElementById('hh').style.color="green"
+            }
+        }
+    </script>
+</body>
+</html>
